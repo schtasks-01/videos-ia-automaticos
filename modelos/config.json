@@ -1,0 +1,20 @@
+{
+  "configurado": false,
+  "nome_da_pessoa": "",
+  "ia_de_video": "",
+  "vinculo_conferido": false,
+  "personagem": {
+    "nome": "",
+    "genero": "",
+    "idade": 0,
+    "jeito": "",
+    "papeis": [],
+    "roupa": "",
+    "voz": "",
+    "foto_referencia": ""
+  },
+  "publico_e_tom": "",
+  "tiktok": "",
+  "horarios": ["06:00", "09:00", "12:00", "15:00", "18:00", "21:00", "00:00"],
+  "agendar_sozinho": false
+}
